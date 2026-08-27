@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Log your daily reading sessions, discover personalized AI book recommendations, and build unstoppable reading streaks with LogBase.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar-wrapper">
+    <nav class="navbar container">
+      <a href="#" class="brand-logo">
+        <span class="logo-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+        </span>
+        <span class="logo-text">LogBase</span>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#motivation" class="nav-link">Motivation</a>
+      </div>
+
+      <div class="nav-actions">
+        <!-- Replace these URLs with your live AWS Elastic Beanstalk domain -->
+        <a href="https://your-aws-app.elasticbeanstalk.com/login" class="btn btn-ghost" id="nav-login-btn">Sign In</a>
+        <a href="https://your-aws-app.elasticbeanstalk.com/sign-up" class="btn btn-primary" id="nav-signup-btn">Get Started</a>
+      </div>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-container">
+      
+
+
+      <h1 class="hero-title">
+        Read more. Track every page.<br>
+        <span class="text-gradient">Stay inspired every day.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        LogBase makes reading a rewarding daily habit. Log your reading sessions in seconds, unlock smart book recommendations based on your preferences, and maintain a reading streak.
+      </p>
+
+      <div class="hero-cta-group">
+        <a href="https://your-aws-app.elasticbeanstalk.com/sign-up" class="btn btn-primary btn-lg">
+          Start Logging
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+        <a href="#how-it-works" class="btn btn-secondary btn-lg">See How It Works</a>
+      </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Key Pillars Section -->
+  <section class="section features-section" id="features">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="section-tag">Core Features</span>
+        <h2 class="section-title">Built for readers who want to build lasting habits</h2>
+        <p class="section-subtitle">Everything you need to organize your reads, discover new books, and stay consistently motivated.</p>
+      </div>
+
+      <div class="features-grid">
+        
+        <!-- Feature 1: Seamless Data Tracking -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+          </div>
+          <h3 class="feature-heading">Seamless Reading Logs</h3>
+          <p class="feature-description">
+            Track reading minutes, book titles, authors, and genres in one click. Review your complete reading history organized by dates and milestones.
+          </p>
+        </div>
+
+        <!-- Feature 2: Smart AI Recommendations -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+              <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+          </div>
+          <h3 class="feature-heading">Intelligent Recommendations</h3>
+          <p class="feature-description">
+            Never wonder what to read next. Smart algorithms and AI evaluate your favorite genres, authors, and patterns to suggest books you'll genuinely enjoy.
+          </p>
+        </div>
+
+        <!-- Feature 3: Motivation & Streaks -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+          </div>
+          <h3 class="feature-heading">Daily Streaks & Compete</h3>
+          <p class="feature-description">
+            Turn reading into a streak. Earn coins as you log reading time, purchase streak freezes to protect your record, and compete on the global leaderboard.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="section steps-section" id="how-it-works">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="section-tag">Workflow</span>
+        <h2 class="section-title">How LogBase works in 3 simple steps</h2>
+      </div>
+
+      <div class="steps-grid">
+        
+        <div class="step-card">
+          <div class="step-badge">01</div>
+          <h3 class="step-title">Log Your Daily Reading</h3>
+          <p class="step-desc">Enter the title, author, genre, and how many minutes you spent reading today.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-badge">02</div>
+          <h3 class="step-title">Earn Coins & Build Streaks</h3>
+          <p class="step-desc">Each session contributes to your streak and rewards you with coins for streak freezes.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-badge">03</div>
+          <h3 class="step-title">Get Next-Book Inspiration</h3>
+          <p class="step-desc">Browse AI-generated book recommendations tailored precisely to your evolving tastes.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Motivation & Community Section -->
+  <section class="section motivation-section" id="motivation">
+    <div class="container">
+      
+      <div class="motivation-banner">
+        <div class="motivation-content">
+          <span class="section-tag">Motivation That Lasts</span>
+          <h2 class="motivation-heading">Stay accountable with rankings & streak freezes</h2>
+          <p class="motivation-text">
+            Life happens. If you miss a day, use a Streak Freeze to protect your hard-earned record. Check the weekly and monthly leaderboards to see how you rank among other users.
+          </p>
+          <div class="motivation-perks">
+            <div class="perk-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Weekly & Monthly Leaderboards</span>
+            </div>
+            <div class="perk-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Streak Freeze Safety Net</span>
+            </div>
+      
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Call to Action Banner -->
+  <section class="section cta-section">
+    <div class="container">
+      <div class="cta-card">
+        <h2 class="cta-heading">Ready to elevate your reading journey?</h2>
+        <p class="cta-subheading">Join and start tracking your reads, earning streaks, and finding books you love.</p>
+        <div class="cta-button-group">
+          <a href="https://your-aws-app.elasticbeanstalk.com/sign-up" class="btn btn-primary btn-lg">Create Free Account</a>
+          <a href="https://your-aws-app.elasticbeanstalk.com/login" class="btn btn-secondary btn-lg">Sign In to Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="logo-text">LogBase</span>
+        <p class="footer-tagline">Every page counts. Every reader matters.</p>
+      </div>
+      <div class="footer-meta">
+        <p>&copy; <span id="current-year">2026</span> LogBase. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
